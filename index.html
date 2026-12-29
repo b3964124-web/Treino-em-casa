@@ -1,1 +1,95 @@
- <!DOCTYPE html> até </html>
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101827">
+  <meta name="description" content="Treinos em casa para todos os níveis. Comece hoje, no seu ritmo.">
+  <title>Treino em Casa | Seu treino começa aqui</title>
+  <style>
+    :root{--bg:#0b1220;--panel:#121d30;--panel2:#18263b;--text:#f4f7fb;--muted:#a9b6c8;--green:#9be15d;--green2:#6fbd3c;--line:#26364d;--orange:#ffbd69}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;line-height:1.55}
+    a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}.wrap{width:min(1100px,92%);margin:auto}
+    header{position:sticky;top:0;z-index:10;background:rgba(11,18,32,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+    .nav{min-height:68px;display:flex;align-items:center;justify-content:space-between;gap:18px}.brand{font-size:1.15rem;font-weight:900;letter-spacing:-.5px}.brand span{color:var(--green)}
+    nav{display:flex;gap:20px;align-items:center;color:var(--muted);font-size:.94rem}nav a:hover{color:var(--green)}
+    .btn{display:inline-flex;align-items:center;justify-content:center;border:0;border-radius:12px;padding:12px 18px;font-weight:800;background:var(--green);color:#14200e;transition:.2s}.btn:hover{background:#b3f47c;transform:translateY(-1px)}.btn.secondary{background:transparent;color:var(--text);border:1px solid var(--line)}.btn.small{padding:9px 13px;font-size:.88rem}
+    .hero{padding:70px 0 54px;background:radial-gradient(ellipse at 80% 20%,rgba(111,189,60,.17),transparent 40%),linear-gradient(180deg,#101b2c,var(--bg))}
+    .hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center}.eyebrow{color:var(--green);font-weight:800;text-transform:uppercase;letter-spacing:1.5px;font-size:.78rem}
+    h1{font-size:clamp(2.5rem,7vw,4.7rem);line-height:1.03;letter-spacing:-2.5px;margin:12px 0 18px}h1 em{color:var(--green);font-style:normal}.lead{font-size:1.12rem;color:var(--muted);max-width:580px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+    .hero-card{background:linear-gradient(145deg,#1b2b40,#101a2a);border:1px solid #30445c;border-radius:24px;padding:26px;box-shadow:0 22px 60px #0005}.hero-card .big{font-size:3.2rem}.hero-card h2{margin:4px 0 8px}.hero-card p{color:var(--muted);margin:0}
+    .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:22px}.stat{background:#0c1626;border-radius:13px;padding:13px}.stat strong{display:block;color:var(--green);font-size:1.25rem}.stat span{font-size:.78rem;color:var(--muted)}
+    section{padding:54px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:18px;margin-bottom:22px}h2{font-size:clamp(1.7rem,4vw,2.3rem);line-height:1.15;margin:0 0 8px;letter-spacing:-.8px}.sub{color:var(--muted);margin:0}
+    .filters{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0}.filter{background:var(--panel);border:1px solid var(--line);color:var(--muted);border-radius:999px;padding:8px 14px}.filter.active{background:var(--green);color:#14200e;border-color:var(--green);font-weight:800}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:20px;display:flex;flex-direction:column;min-height:225px}.card .emoji{font-size:1.8rem}.tag{display:inline-block;width:max-content;font-size:.74rem;color:var(--green);background:#9be15d18;border:1px solid #9be15d40;padding:4px 9px;border-radius:99px;margin:10px 0}.card h3{margin:0 0 6px}.card p{color:var(--muted);font-size:.92rem;margin:0 0 16px}.card .btn{margin-top:auto;width:100%}
+    .premium{background:linear-gradient(135deg,#172a30,#172238);border:1px solid #456344;border-radius:24px;padding:30px;display:grid;grid-template-columns:1fr auto;gap:20px;align-items:center}.premium .price{font-size:2.3rem;font-weight:900;color:var(--green)}.premium ul{padding-left:20px;color:var(--muted)}.premium li{margin:5px 0}.premium .right{text-align:center;min-width:180px}
+    .how{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.step{padding:18px;background:var(--panel);border:1px solid var(--line);border-radius:16px}.step b{display:block;color:var(--green);font-size:1.2rem;margin-bottom:6px}.step p{margin:0;color:var(--muted);font-size:.92rem}
+    footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-size:.85rem}.footer-row{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+    .modal{position:fixed;inset:0;background:#000b;z-index:30;display:none;align-items:center;justify-content:center;padding:18px}.modal.open{display:flex}.modal-box{width:min(520px,100%);max-height:88vh;overflow:auto;background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:24px}.modal-top{display:flex;justify-content:space-between;gap:12px;align-items:start}.close{border:0;background:var(--panel2);color:var(--text);border-radius:9px;padding:6px 11px}.routine{padding-left:20px;color:var(--muted)}.routine li{margin:9px 0}.notice{color:var(--orange);font-size:.85rem;margin-top:14px}
+    .pix{background:#0b1626;border:1px dashed #57704b;border-radius:12px;padding:12px;word-break:break-all;color:var(--green);margin:12px 0}
+    @media(max-width:760px){nav{gap:12px;font-size:.82rem}.nav .btn{display:none}.hero-grid{grid-template-columns:1fr}.hero{padding-top:48px}.hero-card{max-width:520px}.cards{grid-template-columns:1fr 1fr}.premium{grid-template-columns:1fr}.premium .right{text-align:left}.how{grid-template-columns:1fr}}
+    @media(max-width:480px){nav a:nth-child(2){display:none}.cards{grid-template-columns:1fr}.stats{gap:6px}.stat{padding:10px}.stat span{font-size:.7rem}section{padding:42px 0}}
+  </style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="brand" href="#inicio">TREINO<span>EM CASA</span></a>
+  <nav aria-label="Navegação principal"><a href="#treinos">Treinos</a><a href="#premium">Premium</a><a href="#como-funciona">Como funciona</a></nav>
+  <a class="btn small" href="#treinos">Começar agora</a>
+</div></header>
+<main>
+  <section class="hero" id="inicio"><div class="wrap hero-grid">
+    <div><div class="eyebrow">Seu espaço. Seu ritmo. Sua evolução.</div>
+      <h1>Mais movimento.<br><em>Mais saúde.</em></h1>
+      <p class="lead">Treine em casa com orientações simples, sem precisar de academia. Escolha seu nível e comece com o que você tem.</p>
+      <div class="actions"><a class="btn" href="#treinos">Ver treinos gratuitos</a><a class="btn secondary" href="#premium">Conhecer Premium</a></div>
+    </div>
+    <div class="hero-card"><div class="big">💪</div><h2>Hoje é um ótimo dia para começar.</h2><p>Pequenos passos, feitos com constância, podem trazer grandes mudanças.</p>
+      <div class="stats"><div class="stat"><strong>0</strong><span>equipamento obrigatório</span></div><div class="stat"><strong>3</strong><span>níveis de treino</span></div><div class="stat"><strong>100%</strong><span>no seu ritmo</span></div></div>
+    </div>
+  </div></section>
+  <section id="treinos"><div class="wrap">
+    <div class="section-head"><div><div class="eyebrow">Comece por aqui</div><h2>Escolha seu treino</h2><p class="sub">Planos simples para diferentes níveis e objetivos.</p></div></div>
+    <div class="filters" role="group" aria-label="Filtrar treinos"><button class="filter active" data-filter="todos">Todos</button><button class="filter" data-filter="iniciante">Iniciante</button><button class="filter" data-filter="intermediario">Intermediário</button><button class="filter" data-filter="avancado">Avançado</button></div>
+    <div class="cards" id="workouts">
+      <article class="card" data-level="iniciante"><div class="emoji">🌱</div><span class="tag">Iniciante · 15 min</span><h3>Primeiros passos</h3><p>Movimentos leves para começar a criar o hábito de se exercitar.</p><button class="btn small" data-workout="inicio">Ver treino</button></article>
+      <article class="card" data-level="iniciante"><div class="emoji">🧘</div><span class="tag">Iniciante · 12 min</span><h3>Mobilidade e alongamento</h3><p>Uma sequência tranquila para mobilidade e flexibilidade.</p><button class="btn small" data-workout="mobilidade">Ver treino</button></article>
+      <article class="card" data-level="intermediario"><div class="emoji">🔥</div><span class="tag">Intermediário · 20 min</span><h3>Corpo todo</h3><p>Uma combinação de exercícios para trabalhar o corpo inteiro.</p><button class="btn small" data-workout="corpo">Ver treino</button></article>
+      <article class="card" data-level="intermediario"><div class="emoji">🦵</div><span class="tag">Intermediário · 18 min</span><h3>Pernas e glúteos</h3><p>Exercícios com o peso do próprio corpo.</p><button class="btn small" data-workout="pernas">Ver treino</button></article>
+      <article class="card" data-level="avancado"><div class="emoji">⚡</div><span class="tag">Avançado · 25 min</span><h3>Condicionamento</h3><p>Sequência mais intensa para quem já tem experiência.</p><button class="btn small" data-workout="condicao">Ver treino</button></article>
+      <article class="card" data-level="avancado"><div class="emoji">🏋️</div><span class="tag">Avançado · 25 min</span><h3>Força e resistência</h3><p>Desafie sua resistência respeitando seus limites.</p><button class="btn small" data-workout="forca">Ver treino</button></article>
+    </div>
+  </div></section>
+  <section id="premium"><div class="wrap"><div class="premium">
+    <div><div class="eyebrow">Para dar o próximo passo</div><h2>Conheça o Treino em Casa Premium</h2><p class="sub">Mais variedade para organizar sua rotina de exercícios.</p>
+      <ul><li>Programas organizados por objetivo</li><li>Calendário semanal de treino</li><li>Novas sequências e desafios</li></ul>
+    </div><div class="right"><div class="price">R$ 9,90<small style="font-size:.9rem;color:var(--muted)">/mês</small></div><button class="btn" id="premiumBtn">Ver como assinar</button><p class="sub" style="font-size:.76rem;margin-top:8px">Pagamento via Pix</p></div>
+  </div></div></section>
+  <section id="como-funciona"><div class="wrap"><div class="eyebrow">Sem complicação</div><h2>Como começar</h2><div class="how" style="margin-top:20px">
+    <div class="step"><b>01 · Escolha</b><p>Selecione um treino adequado ao seu nível atual.</p></div><div class="step"><b>02 · Prepare-se</b><p>Separe um espaço livre, use roupas confortáveis e tenha água por perto.</p></div><div class="step"><b>03 · Respeite seu ritmo</b><p>Faça pausas quando precisar e evolua gradualmente.</p></div>
+  </div><p class="notice">Atenção: este conteúdo é informativo e não substitui orientação profissional. Se sentir dor, tontura ou mal-estar, pare o exercício. Se tiver alguma condição de saúde ou dúvida sobre sua aptidão, procure orientação de um profissional de saúde.</p></div></section>
+</main>
+<footer><div class="wrap footer-row"><span>© <span id="year"></span> Treino em Casa. Feito para começar de onde você está.</span><span>Movimente-se com responsabilidade 💚</span></div></footer>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><div class="modal-box"><div class="modal-top"><div><div class="eyebrow">Treino em Casa</div><h2 id="modalTitle">Seu treino</h2></div><button class="close" id="closeModal" aria-label="Fechar">✕</button></div><div id="modalContent"></div></div></div>
+<script>
+const plans={
+ inicio:{title:"Primeiros passos",time:"15 minutos",items:["Aquecimento: caminhada parada — 3 minutos","Agachamento curto — 2 séries de 8 repetições","Flexão na parede — 2 séries de 8 repetições","Marcha parada — 2 séries de 45 segundos","Respiração e alongamento leve — 2 minutos"]},
+ mobilidade:{title:"Mobilidade e alongamento",time:"12 minutos",items:["Caminhada leve no lugar — 2 minutos","Círculos lentos com os ombros — 1 minuto","Mobilidade de quadril — 2 minutos","Alongamento leve de panturrilha — 2 minutos","Alongamento confortável de braços e costas — 3 minutos","Respiração tranquila — 2 minutos"]},
+ corpo:{title:"Corpo todo",time:"20 minutos",items:["Aquecimento — 3 minutos","Agachamento — 3 séries de 10 repetições","Flexão adaptada — 3 séries de 8 repetições","Ponte de glúteos — 3 séries de 12 repetições","Prancha adaptada — 3 séries de 20 segundos","Volta à calma — 2 minutos"]},
+ pernas:{title:"Pernas e glúteos",time:"18 minutos",items:["Aquecimento — 3 minutos","Agachamento — 3 séries de 12 repetições","Elevação de panturrilha — 3 séries de 15 repetições","Ponte de glúteos — 3 séries de 12 repetições","Abdução de quadril deitado — 2 séries de 10 por lado","Alongamento leve — 2 minutos"]},
+ condicao:{title:"Condicionamento",time:"25 minutos",items:["Aquecimento progressivo — 5 minutos","Polichinelo adaptado ou sem salto — 3 séries de 30 segundos","Agachamento — 3 séries de 15 repetições","Corrida parada leve — 3 séries de 40 segundos","Prancha — 3 séries de 25 segundos","Volta à calma — 4 minutos"]},
+ forca:{title:"Força e resistência",time:"25 minutos",items:["Aquecimento — 5 minutos","Agachamento lento — 3 séries de 12 repetições","Flexão adaptada ou tradicional — 3 séries de 8 repetições","Avanço curto alternado — 3 séries de 8 por lado","Ponte de glúteos — 3 séries de 15 repetições","Prancha — 3 séries de 25 segundos","Alongamento leve — 2 minutos"]}
+};
+const modal=document.getElementById("modal"),content=document.getElementById("modalContent"),title=document.getElementById("modalTitle");
+function showModal(t,html){title.textContent=t;content.innerHTML=html;modal.classList.add("open")}
+document.querySelectorAll("[data-workout]").forEach(btn=>btn.addEventListener("click",()=>{const p=plans[btn.dataset.workout];showModal(p.title,'<p class="sub">Duração aproximada: '+p.time+'</p><ol class="routine">'+p.items.map(x=>'<li>'+x+'</li>').join("")+'</ol><p class="notice">Adapte os movimentos ao seu condicionamento. Descanse entre as séries e não force movimentos que causem dor.</p>')}));
+document.querySelectorAll(".filter").forEach(btn=>btn.addEventListener("click",()=>{document.querySelectorAll(".filter").forEach(b=>b.classList.remove("active"));btn.classList.add("active");document.querySelectorAll(".card").forEach(card=>card.hidden=btn.dataset.filter!=="todos"&&card.dataset.level!==btn.dataset.filter)}));
+document.getElementById("premiumBtn").addEventListener("click",()=>showModal("Assinatura Premium",'<p>O plano Premium custa <strong>R$ 9,90 por mês</strong>.</p><p>Para solicitar a assinatura, faça o pagamento via Pix usando a chave abaixo e guarde o comprovante. A liberação do acesso precisa ser confirmada manualmente pelo responsável pelo site.</p><div class="pix" id="pixKey">b3964124@gmail.com</div><button class="btn" id="copyPix">Copiar chave Pix</button><p class="notice">Confira o nome do destinatário no aplicativo do seu banco antes de confirmar o pagamento. Não faça o Pix se os dados não corresponderem ao destinatário esperado.</p>'));
+document.getElementById("closeModal").addEventListener("click",()=>modal.classList.remove("open"));
+modal.addEventListener("click",e=>{if(e.target===modal)modal.classList.remove("open")});
+document.addEventListener("keydown",e=>{if(e.key==="Escape")modal.classList.remove("open")});
+content.addEventListener("click",e=>{if(e.target.id==="copyPix"){const key=document.getElementById("pixKey").textContent;navigator.clipboard?.writeText(key).then(()=>{e.target.textContent="Chave copiada!"}).catch(()=>{e.target.textContent="Copie: "+key})}});
+document.getElementById("year").textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
